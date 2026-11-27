@@ -29,7 +29,7 @@ Estudiante de **Licenciatura en Ciberseguridad** en la Universidad Tecnológica 
 - **Analista de Seguridad · SprayFoam CM** *(2025 – 2026)* — Endurecimiento de plataforma web corporativa, aplicación de controles CIS v8 / NIST / ISO 27001, reportes de vulnerabilidades y análisis de incidentes y correos contra phishing.
 - **Desarrollo de Software e Infraestructura · Independiente** — Administración de servidores Linux y Windows Server, virtualización en Proxmox VE, configuración de redes y automatización de servicios.
 - **2.º Lugar · OEA Cyber Challenger 2026** — Competencia de ciberseguridad.
-- **2.º Lugar · Hackathon Copa Airlines 2026** — DevOps, APIs y Observabilidad.
+- **7.º Lugar · Hackathon Copa Airlines 2026** — DevOps, APIs y Observabilidad.
 - **Investigación Académica (COICIT 2025 / UTP)** — Artículos sobre *Monitoreo de Calidad de Agua con IoT (AquaGuard)* y *Deepfakes y riesgos en ciberseguridad*.
 
 ---
